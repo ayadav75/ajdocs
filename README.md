@@ -1,4 +1,4 @@
-# AJDocs
+# AJDocs - Part of Take Home Assessment
 
 A lightweight collaborative document editor: create and edit rich-text documents, import files, and share documents with other users.
 
